@@ -1,0 +1,16 @@
+{
+  "name": "akvin-minecraft",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Akvin: AI companion for Minecraft Java Edition (mineflayer + Ollama)",
+  "main": "bot.js",
+  "dependencies": {
+    "mineflayer": "^4.30.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10"
+  },
+  "optionalDependencies": {
+    "prismarine-viewer": "^1.33.0",
+    "canvas": "^3.0.0"
+  }
+}
