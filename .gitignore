@@ -1,0 +1,22 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+
+# Node.js dependencies
+node_modules/
+
+# Local/generated assets
+sd/*.exe
+sd/*.dll
+sd/*.gguf
+sd/*.safetensors
+Images/
+
+# Local IDE and OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
