@@ -1,5 +1,7 @@
 # MyAI
 
+**Version:** 1.1.0
+
 MyAI is a local C# and Avalonia desktop application built on Ollama.
 
 ## Requirements

@@ -1,4 +1,5 @@
 Моя ИИ: локальное приложение (C# + Avalonia) поверх Ollama.
+Версия: 1.1.0
 
 1. Установите Ollama (ollama.com) и .NET 10 SDK (dotnet.microsoft.com).
 2. В терминале:
